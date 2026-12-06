@@ -1,0 +1,12 @@
+<Window x:Class="AutoTheme.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AutoTheme">
+    <StackPanel Padding="24" Spacing="16">
+        <TextBlock Text="Tema automático" Style="{StaticResource SubtitleTextBlockStyle}"/>
+        <TimePicker x:Name="LightPicker" Header="Tema claro a partir das" MinuteIncrement="5"/>
+        <TimePicker x:Name="DarkPicker" Header="Tema escuro a partir das" MinuteIncrement="5"/>
+        <ToggleSwitch x:Name="StartupSwitch" Header="Iniciar com o Windows" OnContent="Ativo" OffContent="Desativado"/>
+        <Button x:Name="SaveButton" Content="Guardar" Style="{StaticResource AccentButtonStyle}"/>
+    </StackPanel>
+</Window>
