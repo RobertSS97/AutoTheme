@@ -1,5 +1,5 @@
 #define AppName "AutoTheme"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0"
 
 [Setup]
 AppId={{B3F1C5A2-7D4E-4C1B-9A55-0A17F00D0001}
@@ -26,13 +26,12 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Files]
 Source: "publish\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "Assets/AutoTheme.ico"; DestDir: "{app}"
 
 [Icons]
 Name: "{autoprograms}\{#AppName}"; Filename: "{app}\AutoTheme.exe"
 
 [Run]
-Filename: "{app}\AutoTheme.exe"; Description: "Iniciar {#AppName}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\AutoTheme.exe"; Parameters: "--settings"; Description: "Iniciar {#AppName}"; Flags: nowait postinstall skipifsilent
 
 [UninstallRun]
 Filename: "{sys}\taskkill.exe"; Parameters: "/F /IM AutoTheme.exe"; Flags: runhidden; RunOnceId: "KillApp"

@@ -18,7 +18,7 @@ public partial class App : Application
         _scheduler.Start();
 
         // Primeira execução: mostra logo as definições para escolher os horários.
-        if (!Settings.IsConfigured) ShowSettings();
+        if (!Settings.IsConfigured || Environment.GetCommandLineArgs().Contains("--settings")) ShowSettings();
 
         // Abrir o programa de novo (2.ª instância) mostra as definições.
         var dq = Microsoft.UI.Dispatching.DispatcherQueue.GetForCurrentThread();

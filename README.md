@@ -8,7 +8,7 @@ Programa leve para Windows (WinUI 3) que alterna automaticamente entre o tema cl
 - Reaplica o tema certo ao acordar do sono ou ao mudar a hora do sistema
 
 ## Instalação
-Descarrega `AutoTheme-Setup-1.0.0.exe` na página de [Releases](../../releases) e executa. Não precisa de privilégios de administrador.
+Descarrega `AutoTheme-Setup-1.0.exe` na página de [Releases](../../releases) e executa. Não precisa de privilégios de administrador.
 
 ## Compilar
 ```powershell
