@@ -10,7 +10,7 @@ public partial class App : Application
 
     public App() => InitializeComponent();
 
-    // Sem janela no arranque: só ícone na bandeja + temporizador.
+    // Sem janela na inicialização: só ícone na área de notificação + temporizador.
     protected override void OnLaunched(LaunchActivatedEventArgs args)
     {
         _scheduler = new Scheduler();

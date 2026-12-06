@@ -1,14 +1,14 @@
 # AutoTheme ☀️🌙
 
-Programa leve para Windows (WinUI 3) que alterna automaticamente entre o tema claro e o escuro à hora que escolheres.
+Programa leve para Windows (WinUI 3) que alterna automaticamente entre o tema claro e o escuro no horário que você escolher.
 
-- Vive na bandeja do sistema, sem janela aberta e sem consumo de CPU entre transições
-- Horários configuráveis (duplo clique no ícone da bandeja)
+- Fica na área de notificação, sem janela aberta e sem consumo de CPU entre transições
+- Horários configuráveis (duplo clique no ícone da área de notificação)
 - Opção de iniciar com o Windows
-- Reaplica o tema certo ao acordar do sono ou ao mudar a hora do sistema
+- Reaplica o tema certo ao sair da suspensão ou ao mudar a hora do sistema
 
 ## Instalação
-Descarrega `AutoTheme-Setup-1.0.exe` na página de [Releases](../../releases) e executa. Não precisa de privilégios de administrador.
+Baixe o `AutoTheme-Setup-1.0.exe` na página de [Releases](../../releases) e execute. Não precisa de privilégios de administrador.
 
 ## Compilar
 ```powershell

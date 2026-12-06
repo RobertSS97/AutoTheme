@@ -2,7 +2,7 @@ using System.Runtime.InteropServices;
 
 namespace AutoTheme;
 
-/// <summary>Ícone na bandeja via Win32 puro (janela só de mensagens, sem custo de UI).</summary>
+/// <summary>Ícone na área de notificação via Win32 puro (janela só de mensagens, sem custo de UI).</summary>
 sealed class Tray : IDisposable
 {
     const uint WM_APP_TRAY = 0x8001, WM_LBUTTONDBLCLK = 0x0203, WM_RBUTTONUP = 0x0205, WM_COMMAND = 0x0111;
@@ -59,7 +59,7 @@ sealed class Tray : IDisposable
     void ShowMenu()
     {
         var m = CreatePopupMenu();
-        AppendMenu(m, 0, ID_SETTINGS, "Definições…");
+        AppendMenu(m, 0, ID_SETTINGS, "Configurações…");
         AppendMenu(m, 0, ID_TOGGLE, "Alternar tema agora");
         AppendMenu(m, 0, ID_EXIT, "Sair");
         GetCursorPos(out var p);

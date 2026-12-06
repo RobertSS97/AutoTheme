@@ -14,7 +14,7 @@ public sealed partial class SettingsWindow : Window
         AppWindow.Resize(new Windows.Graphics.SizeInt32(400, 560));
         var ico = Path.Combine(AppContext.BaseDirectory, "AutoTheme.ico");
         if (File.Exists(ico)) AppWindow.SetIcon(ico);
-        // Fechar = esconder (a app vive na bandeja).
+        // Fechar = esconder (a app vive na área de notificação).
         AppWindow.Closing += (_, a) => { a.Cancel = true; AppWindow.Hide(); };
         SaveButton.Click += (_, _) =>
         {

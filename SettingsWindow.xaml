@@ -12,14 +12,14 @@
         <StackPanel Grid.Row="1" Spacing="16">
             <TimePicker x:Name="LightPicker" Header="Tema claro a partir das" MinuteIncrement="5"/>
             <TimePicker x:Name="DarkPicker" Header="Tema escuro a partir das" MinuteIncrement="5"/>
-            <ToggleSwitch x:Name="StartupSwitch" Header="Iniciar com o Windows" OnContent="Ativo" OffContent="Desativado"/>
-            <Button x:Name="SaveButton" Content="Guardar" Style="{StaticResource AccentButtonStyle}"/>
+            <ToggleSwitch x:Name="StartupSwitch" Header="Iniciar com o Windows" OnContent="Ativado" OffContent="Desativado"/>
+            <Button x:Name="SaveButton" Content="Salvar" Style="{StaticResource AccentButtonStyle}"/>
         </StackPanel>
         <StackPanel Grid.Row="2" Spacing="2">
             <Rectangle Height="1" Fill="{ThemeResource DividerStrokeColorDefaultBrush}" Margin="0,0,0,8"/>
             <TextBlock Text="Sobre" FontWeight="SemiBold"/>
             <TextBlock Text="AutoTheme 1.0 – desenvolvido por RobertSS97" Opacity="0.8" TextWrapping="Wrap"/>
-            <HyperlinkButton Content="Ver os meus outros projetos no GitHub" NavigateUri="https://github.com/RobertSS97" Padding="0,4"/>
+            <HyperlinkButton Content="Veja meus outros projetos no GitHub" NavigateUri="https://github.com/RobertSS97" Padding="0,4"/>
         </StackPanel>
     </Grid>
 </Window>
